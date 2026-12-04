@@ -1,0 +1,52 @@
+name: Become a Founding Node
+description: Join the first 20 testers of the NeuroMesh network.
+title: "Founding Node: "
+labels: ["founding-node"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for wanting to help. The first 20 Founding Nodes test the network between real, independent computers, get direct contact with the founder and shape what comes next. Please do not write anything private here: this page is public.
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows version
+      options: ["Windows 11", "Windows 10", "Other (not supported yet)"]
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card
+      placeholder: "e.g. Intel Iris Xe, NVIDIA RTX 3060, AMD Radeon 780M"
+    validations:
+      required: true
+  - type: dropdown
+    id: ram
+    attributes:
+      label: Memory (RAM)
+      options: ["8 GB", "16 GB", "32 GB or more", "Less than 8 GB"]
+    validations:
+      required: true
+  - type: dropdown
+    id: online
+    attributes:
+      label: How long could your computer stay in the network on a usual day?
+      options: ["Less than 2 hours", "2–8 hours", "More than 8 hours"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: test
+    attributes:
+      label: What would you like to try?
+      options:
+        - label: Ask questions and see answers come from other computers
+        - label: Train a skill on my own documents and share it
+        - label: Keep pieces of shared materials (Keeper)
+        - label: Lend spare computing power to others' tasks
+        - label: Build a mini app
+  - type: textarea
+    id: why
+    attributes:
+      label: Anything else we should know?
+      placeholder: "What you hope NeuroMesh can do for you, or how you found it"

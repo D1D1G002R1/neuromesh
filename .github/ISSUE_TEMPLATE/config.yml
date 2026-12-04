@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Download NeuroMesh
+    url: https://github.com/D1D1G002R1/neuromesh/releases/latest
+    about: The latest installer for Windows 10 and 11.
